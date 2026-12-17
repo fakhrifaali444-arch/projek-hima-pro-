@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 const projectRoot = path.dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig({
-  base: '/projek-uwms/',
+  base: '/projek-hima-pro-/',
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
